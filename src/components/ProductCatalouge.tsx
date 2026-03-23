@@ -15,7 +15,7 @@ const ProductCatalogue = () => (
       <div className="text-center mb-20">
         <h2 className="text-4xl font-bold mb-6">Product Catalogue</h2>
         <p className="text-white/60 max-w-2xl mx-auto">
-          Discover our specialized AI agents built for enterprise operations.
+          Discover our specialized Agentic Workflows built for enterprise operations.
         </p>
       </div>
       <div className="grid md:grid-cols-2 gap-8">

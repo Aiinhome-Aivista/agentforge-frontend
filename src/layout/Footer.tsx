@@ -20,22 +20,20 @@ const Footer = () => (
             <span className="text-xl font-bold tracking-tighter">AgentForge</span>
           </a>
           <p className="text-white/40 max-w-sm leading-relaxed">
-            The Enterprise AI Execution Platform. Bridging the gap between raw operational data and autonomous execution.
+            The Enterprise Agentic Workflows Platform. Bridging the gap between raw operational data and autonomous execution.
           </p>
         </div>
         <div>
-          <h4 className="font-bold mb-6">Platform</h4>
+          <h4 className="font-bold mb-6">The Fabric</h4>
           <ul className="space-y-4 text-sm text-white/40">
-            <li><a href="#" className="hover:text-emerald-400">Process Discovery</a></li>
-            <li><a href="#" className="hover:text-emerald-400">Agent Marketplace</a></li>
-            <li><a href="#" className="hover:text-emerald-400">Governance</a></li>
-            <li><a href="#" className="hover:text-emerald-400">Integrations</a></li>
+            <li><a href="#platform" className="hover:text-emerald-400">Constraints-Driven Execution</a></li>
+            <li><a href="#platform" className="hover:text-emerald-400">Codified Intelligence</a></li>
           </ul>
         </div>
         <div>
           <h4 className="font-bold mb-6">Company</h4>
           <ul className="space-y-4 text-sm text-white/40">
-            <li><a href="#" className="hover:text-emerald-400">About Us</a></li>
+            <li><a href="#why-agents" className="hover:text-emerald-400">The Shift</a></li>
             <li><a href="#" className="hover:text-emerald-400">Careers</a></li>
             <li><a href="#" className="hover:text-emerald-400">Contact</a></li>
             <li><a href="#" className="hover:text-emerald-400">Privacy Policy</a></li>
@@ -43,7 +41,7 @@ const Footer = () => (
         </div>
       </div>
       <div className="flex flex-col md:flex-row justify-between items-center gap-6 pt-8 border-t border-white/5 text-xs text-white/20">
-        <p>© 2026 AgentForge AI. All rights reserved.</p>
+        <p>© 2026 AgentForge. Human-Led. Agent-Operated. Outcome-Driven.</p>
         <div className="flex gap-6">
           <Globe className="w-4 h-4 hover:text-white cursor-pointer" />
           <Users className="w-4 h-4 hover:text-white cursor-pointer" />

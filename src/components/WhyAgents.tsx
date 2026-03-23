@@ -15,7 +15,7 @@ const WhyAgents = () => (
     <div className="max-w-7xl mx-auto">
       <div className="grid lg:grid-cols-2 gap-16 items-center">
         <div>
-          <h2 className="text-4xl font-bold mb-8">Why Enterprise AI Agents Over Traditional Automation?</h2>
+          <h2 className="text-4xl font-bold mb-8">Why Enterprise Agentic Workflows Over Traditional Automation?</h2>
           <div className="space-y-8">
             <div className="flex gap-6">
               <div className="flex-shrink-0 w-12 h-12 glass rounded-full flex items-center justify-center">
@@ -35,7 +35,7 @@ const WhyAgents = () => (
               <div>
                 <h4 className="text-lg font-bold mb-2">Unstructured Data Mastery</h4>
                 <p className="text-white/60 text-sm leading-relaxed">
-                  AI agents boast roughly 40% higher accuracy than RPA when dealing with variable document layouts and unstructured inputs.
+                  Agentic workflows boast roughly 40% higher accuracy than RPA when dealing with variable document layouts and unstructured inputs.
                 </p>
               </div>
             </div>
