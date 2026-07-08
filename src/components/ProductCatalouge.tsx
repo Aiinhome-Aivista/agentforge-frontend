@@ -37,11 +37,11 @@ const ProductCatalogue = () => (
           <div className="w-14 h-14 bg-emerald-500/10 rounded-2xl flex items-center justify-center mb-6">
             <Zap className="w-7 h-7 text-emerald-400" />
           </div>
-          <h3 className="text-3xl font-bold mb-4">AgentforceX</h3>
+          <h3 className="text-3xl font-bold mb-4">AgentForgeX</h3>
           <p className="text-white/60 mb-8 leading-relaxed">
             Process analysis tool that transforms raw business data into structured workflows, identifies inefficiencies, and recommends automation to improve speed, accuracy, and operational efficiency.          </p>
-          <button className="flex items-center gap-2 text-emerald-400 font-bold hover:text-emerald-300 transition-colors group/btn cursor-pointer" onClick={() => window.open("https://agentforge.services/agentforcex/", "_blank")}>
-            Proceed  to AgentforceX <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+          <button className="flex items-center gap-2 text-emerald-400 font-bold hover:text-emerald-300 transition-colors group/btn cursor-pointer" onClick={() => window.open("https://agentforge.services/agentforgex/", "_blank")}>
+            Proceed  to AgentForgeX <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
           </button>
         </div>
       </div>

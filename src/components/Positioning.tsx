@@ -63,15 +63,15 @@ const Positioning = () => {
               viewport={{ once: true }}
               transition={{ delay: index * 0.2, duration: 0.8 }}
               className={`group p-6 md:p-8 rounded-xl relative transition-all duration-500 overflow-hidden ${card.highlight
-                  ? 'bg-zinc-900 border-l-[4px] border-emerald-500 shadow-xl shadow-emerald-500/5'
-                  : 'bg-zinc-900/40 border-l-[4px] border-emerald-500/20 hover:border-emerald-500/50'
+                ? 'bg-zinc-900 border-l-[4px] border-emerald-500 shadow-xl shadow-emerald-500/5'
+                : 'bg-zinc-900/40 border-l-[4px] border-emerald-500/20 hover:border-emerald-500/50'
                 }`}
             >
               <div className="flex gap-6 items-start">
                 {/* Card Number */}
                 <div className={`w-12 h-12 rounded-lg border flex items-center justify-center shrink-0 transition-colors ${card.highlight
-                    ? 'bg-emerald-500 border-emerald-400 text-black shadow-lg shadow-emerald-500/40'
-                    : 'border-white/10 text-white/30 group-hover:border-emerald-500/30 group-hover:text-emerald-400'
+                  ? 'bg-emerald-500 border-emerald-400 text-black shadow-lg shadow-emerald-500/40'
+                  : 'border-white/10 text-white/30 group-hover:border-emerald-500/30 group-hover:text-emerald-400'
                   }`}>
                   <span className="text-lg font-black">{card.number}</span>
                 </div>
@@ -92,17 +92,9 @@ const Positioning = () => {
                   </h3>
 
                   {card.highlight ? (
-                    <div className="space-y-6">
-                      <div className="w-16 h-1 bg-emerald-500" />
-                      <div className="flex items-center gap-2">
-                        <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                        <span className="text-emerald-400 text-xs font-black tracking-[0.3em] uppercase">
-                          {card.description}
-                        </span>
-                      </div>
-
+                    <div className="relative">
                       {/* Decorative background element for Card 3 */}
-                      <div className="absolute -bottom-6 -right-6 opacity-[0.03] text-emerald-500 rotate-12">
+                      <div className="absolute -bottom-6 -right-50 opacity-[0.03] text-emerald-500 rotate-12">
                         <svg width="200" height="200" viewBox="0 0 24 24" fill="currentColor">
                           <path d="M21,16.5C21,16.88 20.79,17.21 20.47,17.38L12.57,21.82C12.41,21.94 12.21,22 12,22C11.79,22 11.59,21.94 11.43,21.82L3.53,17.38C3.21,17.21 3,16.88 3,16.5V7.5C3,7.12 3.21,6.79 3.53,6.62L11.43,2.18C11.59,2.06 11.79,2 12,2C12.21,2 12.41,2.06 12.57,2.18L20.47,6.62C20.79,6.79 21,7.12 21,7.5V16.5Z" />
                         </svg>
