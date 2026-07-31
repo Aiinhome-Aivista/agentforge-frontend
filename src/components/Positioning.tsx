@@ -76,6 +76,7 @@ const Positioning = () => {
                   <span className="text-lg font-black">{card.number}</span>
                 </div>
 
+
                 <div className="space-y-4">
                   <h3 className={`text-xl md:text-2xl font-black tracking-tight leading-tight ${card.highlight ? 'text-white italic font-bold uppercase' : 'text-white/90'
                     }`}>
