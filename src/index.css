@@ -1,25 +1,177 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-  
-  --color-brand-primary: #10b981; /* emerald-500 */
+  --color-brand-primary: #10b981;
   --color-brand-dark: #0a0a0a;
   --color-brand-surface: #171717;
-}
-
-@layer base {
-  body {
-    @apply bg-brand-dark text-white font-sans antialiased;
-  }
 }
 
 .glass {
   @apply bg-white/5 backdrop-blur-lg border border-white/10;
 }
 
-.gradient-text {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-cyan-400;
+@layer base {
+  body {
+    margin: 0;
+    background: #090B0A;
+    color: #F3F5F1;
+    font-family: Inter, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  p,
+  li,
+  figcaption {
+    text-wrap: pretty;
+  }
+
+  a {
+    color: #34D399;
+  }
+
+  a:hover {
+    color: #F3F5F1;
+  }
+
+  header nav a:not([href="/get-your-value-tree"]):not([href="/contact-us"]),
+  header a[href="https://agentforge.services/agentforgex/login"],
+  header button,
+  header a[href="/contact-us"],
+  header a[href="/get-your-value-tree"] {
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+  }
+
+  header nav a:not([href="/get-your-value-tree"]):not([href="/contact-us"]):hover,
+  header a[href="https://agentforge.services/agentforgex/login"]:hover,
+  header button:hover {
+    color: #34D399 !important;
+  }
+
+  header button[aria-expanded]:hover,
+  header a[href="/contact-us"]:hover {
+    border-color: #34D399 !important;
+    color: #34D399 !important;
+  }
+
+  header a[href="/get-your-value-tree"]:hover,
+  header a[href="/contact-us"][style*="background: rgb(52, 211, 153)"]:hover,
+  header a[href="/contact-us"][style*="background: #34D399"]:hover {
+    background: #6EE7B7 !important;
+    border-color: #6EE7B7 !important;
+    color: #06100B !important;
+  }
+
+  footer a,
+  footer button {
+    transition: color 0.15s ease;
+  }
+
+  footer a:hover,
+  footer button:hover {
+    color: #34D399 !important;
+  }
+
+  :focus-visible {
+    outline: 2px solid #F1E27A;
+    outline-offset: 3px;
+  }
+
+  input::placeholder {
+    color: #8F9892;
+    opacity: 1;
+  }
+}
+
+select {
+  text-align: left;
+  text-align-last: left;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F3F5F1' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 14px center !important;
+  background-size: 16px 16px !important;
+  padding-left: 16px !important;
+  padding-right: 40px !important;
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .flow {
+    animation: flow 1s linear infinite;
+  }
+}
+
+.opm {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .rfig {
+    display: none !important;
+  }
+  .op {
+    display: none;
+  }
+  .opm {
+    display: inline;
+  }
+  .cashb {
+    margin: 0 !important;
+  }
+}
+
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: "+";
+  font-size: 26px;
+  line-height: 1;
+  font-weight: 400;
+  flex: none;
+  color: #AEB6B0;
+}
+
+details[open] summary::after {
+  content: "\2212";
+}
+
+@keyframes rise {
+  0% {
+    clip-path: inset(100% 0 0 0);
+    opacity: 1;
+  }
+  13% {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+  93% {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+  97% {
+    clip-path: inset(0 0 0 0);
+    opacity: 0;
+  }
+  100% {
+    clip-path: inset(100% 0 0 0);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lit {
+    animation: rise 20s ease-out infinite;
+  }
 }
